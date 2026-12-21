@@ -22,6 +22,7 @@ function renderLesson(){
  $("#lessonArea").innerHTML=`
  <div class="lesson-top"><div><small>${escapeHtml(current.title)} · Página ${pageIndex+1} de 100</small><h3>${escapeHtml(l.title)}</h3><span class="module-tag">${escapeHtml(l.module)}</span></div><b>${pct}%</b></div>
  <div class="progress"><span style="width:${pct}%"></span></div>
+ <nav class="module-navigation">${moduleButtons}</nav>
  <div class="lesson-actions"><button class="secondary" id="listen">🔊 Escuchar lección</button><button class="secondary" id="stop">■ Detener audio</button></div>
  <section class="lesson-block"><h4>🎯 Objetivo de aprendizaje</h4><p>${escapeHtml(c.objective)}</p></section>
  <section class="lesson-block"><h4>📘 Explicación</h4><p>${escapeHtml(c.explanation)}</p></section>
