@@ -36,6 +36,7 @@
   <div class="panel cert-form">
     <label>Nombre completo del estudiante<input id="certName" placeholder="Nombre y apellidos"></label>
     <label>Curso aprobado<select id="certCourse"></select></label>
+    
     <button class="primary full" id="makeCert" type="button">Generar vista previa</button>
     <div id="certOutput" class="certificate-output" hidden>
       <div class="certificate" id="certificateCard"><span>ACADEMIA DIGITAL</span><b>CERTIFICADO</b><small>DE APROBACIÓN</small><p>Se certifica que</p><h3 id="certStudent"></h3><p>ha completado satisfactoriamente el curso</p><i id="certCourseName"></i><hr><small id="certDate"></small><small id="certNumber"></small><div id="certQr" class="qr"></div><small>Escanea para consultar los datos del certificado</small></div>
@@ -47,6 +48,9 @@
 </main>
 <footer><b>ACADEMIA DIGITAL</b><span>Informática e Inteligencia Artificial</span><span>© <span id="year"></span> · Plataforma educativa</span></footer>
 <dialog id="loginDialog"><form method="dialog" class="dialog-box"><button class="close">×</button><h2>Acceso de estudiante</h2><p>El inicio de sesión seguro se habilita al conectar Supabase.</p><label>Correo<input type="email" placeholder="correo@ejemplo.com"></label><label>Contraseña<input type="password" placeholder="Contraseña"></label><button class="primary" disabled>Acceso próximamente</button></form></dialog>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="config.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="app.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script src="config.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script><script src="app.js"></script>
 </body></html>
