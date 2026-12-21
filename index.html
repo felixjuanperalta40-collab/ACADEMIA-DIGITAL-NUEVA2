@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101b35">
+  <title>Academia Digital | Informática e Inteligencia Artificial</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brandmark">AD</span><span>ACADEMIA DIGITAL<small>INFORMÁTICA E INTELIGENCIA ARTIFICIAL</small></span></a>
+  <nav><a href="#cursos">Cursos</a><a href="#precios">Precios</a><a href="#pagos">Pagos</a></nav>
+  <button class="outline" id="loginBtn">Ingresar</button>
+</header>
+<main>
+<section class="hero">
+  <div class="hero-copy">
+    <span class="eyebrow">APRENDE · PRACTICA · AVANZA</span>
+    <h1>Tu futuro digital <em>comienza aquí.</em></h1>
+    <p>Aprende informática e inteligencia artificial desde cero, a tu ritmo y con evaluaciones por curso.</p>
+    <div class="hero-actions"><a class="primary" href="#cursos">Explorar cursos</a><a class="secondary" href="#precios">Ver inscripción</a></div>
+    <div class="trust"><span>✓ Lecciones paso a paso</span><span>✓ Prácticas y evaluaciones</span><span>✓ Certificados sujetos a aprobación</span></div>
+  </div>
+  <div class="hero-art"><div class="orbit"></div><div class="screen"><div class="screenbar"><i></i><i></i><i></i></div><div class="code">01&nbsp; &lt;academy&gt;<br>02&nbsp;&nbsp; Aprende desde cero<br>03&nbsp;&nbsp; Construye tu futuro<br>04&nbsp; &lt;/academy&gt;</div><div class="ai-chip">✦ IA + EDUCACIÓN</div></div></div>
+</section>
+<section class="stats"><div><b>10</b><span>cursos iniciales</span></div><div><b>Desde cero</b><span>sin experiencia previa</span></div><div><b>A tu ritmo</b><span>aprendizaje flexible</span></div></section>
+<section class="section" id="cursos"><div class="section-head"><div><span class="eyebrow">FORMACIÓN</span><h2>Explora nuestros cursos</h2><p>Contenido inicial incluido en la aplicación; no depende de una tabla de cursos.</p></div><input id="search" placeholder="Buscar un curso..."></div><div id="courseGrid" class="course-grid"></div></section>
+<section class="section learning" id="aula"><div class="section-head"><div><span class="eyebrow">AULA VIRTUAL</span><h2>Continúa aprendiendo</h2><p>Selecciona un curso para abrir sus lecciones y responder la evaluación.</p></div></div><div id="lessonArea" class="lesson-empty">Selecciona un curso para comenzar.</div></section>
+<section class="section pricing" id="precios"><span class="eyebrow">PRECIOS CLAROS</span><h2>Invierte en tu aprendizaje</h2><div class="price-grid"><article class="price-card"><span>INSCRIPCIÓN ÚNICA</span><strong>$3,00</strong><p>Registro inicial en la academia.</p></article><article class="price-card featured"><span>MENSUALIDAD</span><strong>$3,50</strong><p>Acceso mensual a la formación.</p></article><article class="price-card"><span>PRIMER MES</span><strong>$6,50</strong><p>Inscripción más primera mensualidad.</p></article></div><p class="fine">Los pagos se realizan directamente a la cuenta oficial que publique la administración. No envíes dinero a cuentas no verificadas.</p></section>
+<section class="section payment" id="pagos"><div><span class="eyebrow">PAGOS Y COMPROBANTES</span><h2>Envía tu comprobante</h2><p>Completa tus datos, adjunta una foto o captura del comprobante y envíalo para revisión. La activación se realiza después de la validación del administrador.</p><div class="notice">Importante: subir una imagen no confirma el pago. El administrador debe comprobar la transacción y aprobarla.</div></div>
+<form id="paymentForm" class="panel"><label>Nombre del estudiante<input name="student_name" required placeholder="Tu nombre completo"></label><label>Correo electrónico<input name="email" type="email" required placeholder="correo@ejemplo.com"></label><label>Tipo de pago<select name="payment_type"><option>Inscripción ($3,00)</option><option>Mensualidad ($3,50)</option><option>Inscripción + primer mes ($6,50)</option><option>Certificado (consultar valor)</option></select></label><label>Referencia / número de transacción<input name="reference" required placeholder="Referencia del comprobante"></label><label>Foto del comprobante<input name="receipt" type="file" accept="image/*" capture="environment" required></label><button class="primary full" type="submit">Enviar comprobante</button><p id="paymentStatus" class="form-status">Configura Supabase para habilitar el envío seguro.</p></form></section>
+<section class="section cert"><div><span class="eyebrow">CERTIFICACIÓN</span><h2>Demuestra lo que aprendiste</h2><p>Al completar las lecciones y aprobar la evaluación, podrás solicitar tu certificado. La administración revisará que tu cuenta esté al día antes de emitirlo.</p></div><div class="certificate"><span>ACADEMIA DIGITAL</span><b>CERTIFICADO</b><small>DE APROBACIÓN</small><i>Informática e Inteligencia Artificial</i><hr><small>Nombre del estudiante · Curso · Fecha</small></div></section>
+</main>
+<footer><b>ACADEMIA DIGITAL</b><span>Informática e Inteligencia Artificial</span><span>© <span id="year"></span> · Plataforma educativa</span></footer>
+<dialog id="loginDialog"><form method="dialog" class="dialog-box"><button class="close">×</button><h2>Acceso de estudiante</h2><p>El inicio de sesión seguro se habilita al conectar Supabase.</p><label>Correo<input type="email" placeholder="correo@ejemplo.com"></label><label>Contraseña<input type="password" placeholder="Contraseña"></label><button class="primary" disabled>Acceso próximamente</button></form></dialog>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="config.js"></script><script src="app.js"></script>
+</body></html>
