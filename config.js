@@ -1,1 +1,4 @@
-sb_publishable_fzgsKj4N3I6Tr7qZH8jS4Q_E-fdRsgw
+window.ACADEMIA_CONFIG = {
+  supabaseUrl: " https://ieyosdjfrkdtyhyejdaj.supabase.co/rest/v1/ ",
+  supabaseAnonKey: "  sb_secret_97ksO3yvtnxDmmbeTcspQQ_M8RxGvoa "
+};
