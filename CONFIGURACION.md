@@ -2,7 +2,8 @@
 
 ## Qué incluye
 - Sitio web adaptable a teléfono y computadora.
-- 10 cursos precargados con lecciones introductorias y una pregunta de evaluación cada uno.
+- 10 cursos precargados con 100 páginas didácticas cada uno (1.000 páginas en total), organizadas en 10 módulos por curso.
+- Esquemas ilustrados en las lecciones y narración de texto en español mediante la voz del navegador (no requiere audios descargados).
 - Búsqueda de cursos, aula de lecciones, precios y formulario de comprobante.
 - Contenido educativo estático en `app.js`: no se guarda en la base de datos.
 - Esquema SQL inicial para registrar comprobantes en Supabase.
@@ -34,3 +35,10 @@ El formulario de comprobante requiere configurar Supabase:
 
 ## Próxima fase recomendada
 Conectar autenticación de alumnos, panel privado del administrador, revisión de comprobantes, control de mensualidades, seguimiento real de progreso y emisión de certificados verificables. Mantener el contenido de cursos en archivos del repositorio.
+
+
+## Certificados con QR
+La página incluye un generador de vista previa imprimible. El QR de demostración codifica los datos de la muestra y marca el estado como pendiente de validación. **No es todavía un sistema de verificación pública**: para emitir certificados auténticos, la siguiente fase debe guardar cada certificado aprobado en Supabase y hacer que el QR abra una página que consulte ese registro. No entregues la vista previa como certificado oficial.
+
+## Contenido ampliado y audio
+Cada curso contiene 100 páginas organizadas en 10 módulos. Cada página incluye objetivo, explicación, ejemplo guiado, actividad, repaso y un esquema ilustrado. El botón «Escuchar lección» utiliza la función de síntesis de voz del navegador; la voz disponible depende del teléfono/navegador y requiere que el dispositivo permita audio.
