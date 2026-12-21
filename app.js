@@ -17,6 +17,7 @@ function renderLesson(){
  if(!current)return;stopAudio();
  const l=current.lessons[pageIndex], c=l.content;
  const pct=Math.round((pageIndex+1)/100*100);
+ const moduleButtons=(current.modules||[]).map(m=>{const i=current.lessons.findIndex(x=>x.module===m);return '<button type="button" class="secondary module-jump" data-page="'+i+'">'+escapeHtml(m)+'</button>';}).join("");
  $("#lessonArea").className="lesson-panel";
  $("#lessonArea").innerHTML=`
  <div class="lesson-top"><div><small>${escapeHtml(current.title)} · Página ${pageIndex+1} de 100</small><h3>${escapeHtml(l.title)}</h3><span class="module-tag">${escapeHtml(l.module)}</span></div><b>${pct}%</b></div>
